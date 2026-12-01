@@ -10,7 +10,7 @@
 // //   View,
 // // } from "react-native";
 
-// // const API_URL = "http://10.147.4.54:5000";
+// // const API_URL = "http://10.70.150.54:5000";
 
 // // export default function VerifyResetNumber() {
 // //   const router = useRouter();
@@ -328,7 +328,7 @@
 //   View,
 // } from "react-native";
 
-// const API_URL = "http://10.147.4.54:5000";
+// const API_URL = "http://10.70.150.54:5000";
 
 // export default function ForgotPassword() {
 //   const router = useRouter();
@@ -756,7 +756,7 @@ import {
     View,
 } from "react-native";
 
-const API_URL = "http://10.147.4.54:5000";
+const API_URL = "http://10.70.150.54:5000";
 
 export default function ResetPassword() {
   const router = useRouter();

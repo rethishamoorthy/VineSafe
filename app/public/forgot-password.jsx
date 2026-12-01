@@ -232,7 +232,7 @@
 //   ActivityIndicator,
 // } from "react-native";
 
-// const API_URL = "http://10.147.4.54:5000";
+// const API_URL = "http://10.70.150.54:5000";
 
 // export default function ForgotPassword({ navigation }) {
 //   const [email, setEmail] = useState("");
@@ -253,7 +253,7 @@
 
 //   try {
 //     const response = await fetch(
-//       "http://10.147.4.54:5000/api/auth/forgot-password",
+//       "http://10.70.150.54:5000/api/auth/forgot-password",
 //       {
 //         method: "POST",
 //         headers: {
@@ -521,7 +521,7 @@ import {
     View,
 } from "react-native";
 
-const API_URL = "http://10.147.4.54:5000";
+const API_URL = "http://10.70.150.54:5000";
 
 export default function ForgotPassword({ navigation }) {
   const [email, setEmail] = useState("");

@@ -159,7 +159,7 @@ import { Platform } from "react-native";
 // BACKEND
 // =====================================================
 
-const API_URL = "http://10.147.4.54:5000";
+const API_URL = "http://10.70.150.54:5000";
 
 // =====================================================
 // NOTIFICATION HANDLER

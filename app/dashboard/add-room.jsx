@@ -71,8 +71,8 @@ const handleSave = async () => {
 
   try {
     const url = isEditMode
-      ? `http://10.147.4.54:5000/api/room/update/${id}`
-      : "http://10.147.4.54:5000/api/room/add";
+      ? `http://10.70.150.54:5000/api/room/update/${id}`
+      : "http://10.70.150.54:5000/api/room/add";
 
     const method = isEditMode ? "PUT" : "POST";
 

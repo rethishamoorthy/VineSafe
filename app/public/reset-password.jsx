@@ -18,7 +18,7 @@ import {
 } from "react-native";
 
 const API_URL =
-  "http://10.147.4.54:5000";
+  "http://10.70.150.54:5000";
 
 export default function ResetPassword() {
 

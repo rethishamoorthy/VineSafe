@@ -3102,19 +3102,19 @@ import { Ionicons } from "@expo/vector-icons";
 import { StatusBar } from "expo-status-bar";
 import { useEffect, useMemo, useState } from "react";
 import {
-  ActivityIndicator,
-  Dimensions,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
+    ActivityIndicator,
+    Dimensions,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TouchableOpacity,
+    View,
 } from "react-native";
 import Svg, {
-  Circle,
-  Line,
-  Polyline,
-  Text as SvgText,
+    Circle,
+    Line,
+    Polyline,
+    Text as SvgText,
 } from "react-native-svg";
 
 const SCREEN_WIDTH = Dimensions.get("window").width;
@@ -3123,7 +3123,7 @@ const SCREEN_WIDTH = Dimensions.get("window").width;
 // BACKEND
 // =====================================================
 
-const API_URL = "http://10.147.4.54:5000/api/sensor";
+const API_URL = "http://10.70.150.54:5000/api/sensor";
 
 // =====================================================
 // SENSOR THRESHOLDS

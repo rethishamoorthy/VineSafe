@@ -999,7 +999,7 @@ const SCREEN_WIDTH = Dimensions.get("window").width;
 // BACKEND API
 // =====================================================
 
-const API_URL = "http://10.147.4.54:5000/api/sensor";
+const API_URL = "http://10.70.150.54:5000/api/sensor";
 
 // =====================================================
 // THRESHOLDS

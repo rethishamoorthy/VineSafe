@@ -28,7 +28,7 @@ import { sendTestNotification } from "../../utils/notifications";
 // BACKEND API
 // =====================================================
 
-const API_URL = "http://10.147.4.54:5000";
+const API_URL = "http://10.70.150.54:5000";
 
 // =====================================================
 // ALERTS SCREEN
